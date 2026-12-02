@@ -17,6 +17,7 @@ I'm especially interested in **governance, risk and compliance (GRC)**, and in h
 |---|---|
 | [AI Risk Assessment](https://github.com/adrianbuanes/portfolio/tree/main/ai-risk-assessment) | Risk assessment of introducing an AI assistant in a fictional company |
 | [Security Lab](https://github.com/adrianbuanes/portfolio/tree/main/security-lab) | Hands-on labs with SIEM, log analysis and network scanning |
+| [Botium Toys Security Audit](https://github.com/adrianbuanes/botium-toys-security-audit) | Internal security audit of a fictional company: controls and compliance check against PCI DSS, GDPR and SOC, with recommendations |
 
 ### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/adrian-buanes-koxvig-26a966303) · adrianbuanes5@gmail.com
