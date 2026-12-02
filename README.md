@@ -1,6 +1,6 @@
 # Hi, I'm Adrian 👋
 
-Cybersecurity student at Kristiania University in Bergen (graduating 2027), with a background in finance and technical customer support.
+Cybersecurity student at Kristiania University of Applied Sciences in Bergen (graduating 2027), with a background in finance and technical customer support.
 
 I'm especially interested in **governance, risk and compliance (GRC)**, and in how organisations can adopt new technology like AI **securely and responsibly**.
 
