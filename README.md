@@ -21,6 +21,8 @@ I'm especially interested in **governance, risk and compliance (GRC)**, and in h
 | [Cyber Defence Exam (CYB2100)](cyberforsvar/) | Home exam in cyber defence (Norwegian): phishing mitigation with email authentication and MITRE ATT&CK |
 | [Ethical Hacking Exam (ETH2100)](etisk-hacking/) | Lock picking (part 1) and a black- and white-box pentest of a web application (Norwegian): Nmap, Gobuster, SQL injection, OWASP ZAP, with risk ratings and recommendations |
 | [Database Exam (DB1102)](databaser/) | SQL queries and normalisation of a rental database to 3NF (Norwegian) |
+| [GRC Exam – Skyvakt AS (GRC1100)](grc/) | Group report: risk assessment, gap analysis, GDPR/NIS2 compliance, SoA and advice to management for a managed-cloud provider |
+| [IoT/OT Security Exam (IOS3100)](iot-ot-sikkerhet/) | Group exam: STRIDE and DREAD threat modelling, MQTT access control, RFID/NFC/BLE, IoT forensics and firmware security |
 
 ### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/adrian-buanes-koxvig-26a966303) · adrianbuanes5@gmail.com
