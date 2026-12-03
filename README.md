@@ -19,7 +19,8 @@ I'm especially interested in **governance, risk and compliance (GRC)**, and in h
 | [Security Lab](https://github.com/adrianbuanes/portfolio/tree/main/security-lab) | Hands-on labs with SIEM, log analysis and network scanning |
 | [Botium Toys Security Audit](https://github.com/adrianbuanes/botium-toys-security-audit) | Internal security audit of a fictional company: controls and compliance check against PCI DSS, GDPR and SOC, with recommendations |
 | [Cyber Defence Exam (CYB2100)](cyberforsvar/) | Home exam in cyber defence (Norwegian): phishing mitigation with email authentication and MITRE ATT&CK |
-| [Penetration Test – Boris Lockpicks](etisk-hacking/) | Black- and white-box pentest of a web application (Norwegian): Nmap, Gobuster, SQL injection, OWASP ZAP, with risk ratings and recommendations |
+| [Ethical Hacking Exam (ETH2100)](etisk-hacking/) | Lock picking (part 1) and a black- and white-box pentest of a web application (Norwegian): Nmap, Gobuster, SQL injection, OWASP ZAP, with risk ratings and recommendations |
+| [Database Exam (DB1102)](databaser/) | SQL queries and normalisation of a rental database to 3NF (Norwegian) |
 
 ### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/adrian-buanes-koxvig-26a966303) · adrianbuanes5@gmail.com
